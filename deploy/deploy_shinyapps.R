@@ -14,7 +14,8 @@
 # server. The app bundled in inst/app/ is then deployed.
 
 # Rscript does not read a CRAN mirror from RStudio, so set one explicitly.
-if (is.null(getOption("repos")) || getOption("repos")[["CRAN"]] %in% c("", "@CRAN@")) {
+repos <- getOption("repos")
+if (!"CRAN" %in% names(repos) || repos[["CRAN"]] %in% c("", "@CRAN@")) {
   options(repos = c(CRAN = "https://cloud.r-project.org"))
 }
 
