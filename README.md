@@ -12,7 +12,7 @@ patients, 8 sites in 6 countries), so there are no patient privacy concerns.
 
 **Links**
 
-- **Live dashboard:** _not deployed yet; see [Deploy to shinyapps.io](#deploy-to-shinyappsio)_
+- **Live dashboard:** [laoppwuz.shinyapps.io/oncology-trial-data-monitoring](https://laoppwuz.shinyapps.io/oncology-trial-data-monitoring/) (hosted on shinyapps.io; the first load can take ~30 s while the app wakes up)
 - **Step-by-step guide to rebuilding this project:** [docs/guide.html](docs/guide.html) ([view rendered](https://htmlpreview.github.io/?https://github.com/laopp/oncology-trial-data-monitoring/blob/main/docs/guide.html))
 
 ## Why this project
@@ -182,7 +182,7 @@ The dashboard can be hosted for free on [shinyapps.io](https://www.shinyapps.io)
 Rscript deploy/deploy_shinyapps.R
 ```
 
-The script installs `trialdm` from this GitHub repository, so shinyapps.io installs the same version, and deploys the app in `inst/app/` as `https://<your-account>.shinyapps.io/oncology-trial-data-monitoring/`.
+The script installs `trialdm` from this GitHub repository, so shinyapps.io installs the same version, and deploys the app in `inst/app/` as `https://<your-account>.shinyapps.io/oncology-trial-data-monitoring/`. The live demo above was deployed this way.
 
 ## Package structure
 
