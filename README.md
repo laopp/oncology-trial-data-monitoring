@@ -13,7 +13,6 @@ patients, 8 sites in 6 countries), so there are no patient privacy concerns.
 **Links**
 
 - **Live dashboard:** [laoppwuz.shinyapps.io/oncology-trial-data-monitoring](https://laoppwuz.shinyapps.io/oncology-trial-data-monitoring/) (hosted on shinyapps.io; the first load can take ~30 s while the app wakes up)
-- **Step-by-step guide to rebuilding this project:** [docs/guide.html](docs/guide.html) ([view rendered](https://htmlpreview.github.io/?https://github.com/laopp/oncology-trial-data-monitoring/blob/main/docs/guide.html))
 
 ## Why this project
 
@@ -203,7 +202,6 @@ inst/scripts/    run_pipeline.R command-line entry point
 inst/extdata/    bundled example raw CSVs and injected-issue log
 data-raw/        script that regenerates the example data
 deploy/          shinyapps.io deployment script
-docs/guide.html  step-by-step guide to rebuilding the project
 tests/testthat/  unit tests
 ```
 
