@@ -1,0 +1,34 @@
+Package: trialdm
+Type: Package
+Title: Trial Data Monitoring for a Mock Oncology Study
+Version: 0.1.0
+Authors@R: person("ppl", role = c("aut", "cre"), email = "maintainer@example.com")
+Description: Reusable functions for monitoring clinical trial data from a
+    synthetic oncology study: simulation of messy source data, import and
+    export (ETL), cleaning of dates, units, categories and missing values,
+    integration by patient, site and visit, edit checks, cross-source
+    reconciliation and site-level monitoring metrics, plus an interactive
+    Shiny dashboard. All data are synthetic.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Depends: R (>= 4.1.0)
+Imports:
+    dplyr (>= 1.1.0),
+    rlang,
+    stats,
+    tibble,
+    tidyr,
+    tools,
+    utils
+Suggests:
+    bslib,
+    DT,
+    ggplot2,
+    plotly,
+    shiny,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/laopp/oncology-trial-data-monitoring
+BugReports: https://github.com/laopp/oncology-trial-data-monitoring/issues
