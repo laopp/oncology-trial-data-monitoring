@@ -10,6 +10,11 @@ patients, 8 sites in 6 countries), so there are no patient privacy concerns.
 
 ![Dashboard overview](man/figures/overview.png)
 
+**Links**
+
+- **Live dashboard:** _not deployed yet; see [Deploy to shinyapps.io](#deploy-to-shinyappsio)_
+- **Step-by-step guide to rebuilding this project:** [docs/guide.html](docs/guide.html) ([view rendered](https://htmlpreview.github.io/?https://github.com/laopp/oncology-trial-data-monitoring/blob/main/docs/guide.html))
+
 ## Why this project
 
 Clinical data scientists in therapeutic trials spend much of their time making sure
@@ -165,6 +170,20 @@ the tests can prove the checks catch them:
 | ![Site monitoring](man/figures/site-monitoring.png) | ![Edit checks](man/figures/edit-checks.png) |
 | ![Reconciliation](man/figures/reconciliation.png) | ![Patient profile](man/figures/patient-profile.png) |
 
+## Deploy to shinyapps.io
+
+The dashboard can be hosted for free on [shinyapps.io](https://www.shinyapps.io), Posit's Shiny hosting service.
+
+1. Create an account at shinyapps.io.
+2. In shinyapps.io open **Account > Tokens**, click **Show**, then **Show secret**, and run the `rsconnect::setAccountInfo(...)` line it gives you once in R. Keep the token out of Git.
+3. From the repository root run:
+
+```bash
+Rscript deploy/deploy_shinyapps.R
+```
+
+The script installs `trialdm` from this GitHub repository, so shinyapps.io installs the same version, and deploys the app in `inst/app/` as `https://<your-account>.shinyapps.io/oncology-trial-data-monitoring/`.
+
 ## Package structure
 
 ```
@@ -183,6 +202,8 @@ inst/app/        Shiny app
 inst/scripts/    run_pipeline.R command-line entry point
 inst/extdata/    bundled example raw CSVs and injected-issue log
 data-raw/        script that regenerates the example data
+deploy/          shinyapps.io deployment script
+docs/guide.html  step-by-step guide to rebuilding the project
 tests/testthat/  unit tests
 ```
 

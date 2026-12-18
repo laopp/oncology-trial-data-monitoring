@@ -5,3 +5,4 @@
 *.Rcheck/
 trialdm_*.tar.gz
 output/
+rsconnect/
