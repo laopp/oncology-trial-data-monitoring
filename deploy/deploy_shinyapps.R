@@ -13,6 +13,11 @@
 # as a GitHub package and shinyapps.io installs the same version on the
 # server. The app bundled in inst/app/ is then deployed.
 
+# Rscript does not read a CRAN mirror from RStudio, so set one explicitly.
+if (is.null(getOption("repos")) || getOption("repos")[["CRAN"]] %in% c("", "@CRAN@")) {
+  options(repos = c(CRAN = "https://cloud.r-project.org"))
+}
+
 for (p in c("remotes", "rsconnect", "shiny", "bslib", "DT", "ggplot2", "plotly")) {
   if (!requireNamespace(p, quietly = TRUE)) install.packages(p)
 }
